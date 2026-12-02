@@ -1,0 +1,1 @@
+Essence20 Homebrew is an unofficial fan module. Essence20 and the Hasbro lines belong to their owners. · [README](https://github.com/JFranklin3000/essence20-homebrew-starter/blob/main/README.md) · [Issues](https://github.com/JFranklin3000/essence20-homebrew-starter/issues)
