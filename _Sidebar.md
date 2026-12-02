@@ -8,7 +8,6 @@
 - [Building Content](Building-Content)
 - [Compendium Browser](Compendium-Browser)
 - [Export Homebrew](Export-Homebrew)
-- [Your Words, Not the Book's](Your-Words-Not-the-Books)
 - [Guided Tours](Guided-Tours)
 - [Troubleshooting](Troubleshooting)
 
