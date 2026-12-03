@@ -33,7 +33,6 @@ A GM is offered the **Start here** guided tour the first time the module is on i
 - **[Building Content](Building-Content)**: what goes where, the Rules tab, prerequisites, the worked examples
 - **[Compendium Browser](Compendium-Browser)**: how your items show up
 - **[Export Homebrew](Export-Homebrew)**: your world's homebrew as a module zip, and sharing it with updates
-- **[Your Words, Not the Book's](Your-Words-Not-the-Books)**: what not to include
 - **[Guided Tours](Guided-Tours)**: the four tours
 - **[Troubleshooting](Troubleshooting)**: common problems and how to fix them
 
