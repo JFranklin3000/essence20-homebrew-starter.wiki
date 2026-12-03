@@ -40,6 +40,4 @@ Nobody needs Essence20 Homebrew to use it.
 
   Others then install it from the manifest URL in Foundry and get your updates. Export again with a higher version every time you share a change.
 
-Before you share, read [Your Words, Not the Book's](Your-Words-Not-the-Books).
-
 The **Essence20 Homebrew: Export Homebrew** guided tour walks through the window.
